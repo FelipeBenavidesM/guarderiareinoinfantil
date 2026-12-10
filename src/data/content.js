@@ -8,7 +8,7 @@ export const NAV = [
 
 export const CONTACT_INFO = {
   address: "Colono Julio Zelada #2516, Parque Fundadores, Sector La Vara Puerto Montt.",
-  phone: "+56 9 3287 4817",
+  phone: "+56 9 7840 8983",
   email: "reinoinfantilguarderia@gmail.com",
 };
 

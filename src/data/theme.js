@@ -22,8 +22,8 @@ export const C = {
   whatsapp: "#25D366",
 };
 
-export const WHATSAPP_NUMBER = "56932874817"; // dígitos, para el link wa.me
-export const WHATSAPP_NUMBER_DISPLAY = "+56 9 3287 4817"; // formateado, para mostrar en pantalla
+export const WHATSAPP_NUMBER = "56978408983"; // dígitos, para el link wa.me
+export const WHATSAPP_NUMBER_DISPLAY = "+56 9 7840 8983"; // formateado, para mostrar en pantalla
 export const WHATSAPP_MESSAGE =
   "Hola! Me gustaría más información sobre Guardería Reino Infantil.";
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
